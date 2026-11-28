@@ -1,0 +1,22 @@
+# 预训练参数预设（891M 规模实测配置）
+# 用法: python -m spark_ladder.pretrain --config configs/pretrain.yaml
+dim: 2048
+layers: 14
+heads: 16
+kv_heads: 4
+seq: 2048
+bs: 1
+accum: 16
+lr: 0.0001
+ladder_lr_mult: 0.1
+epochs: 2.0
+target_ppl: 15.0
+eval_every: 50
+save_every: 500
+patience: 200
+plateau_evals: 3
+gua_dynamics: true
+gua_aux_w: 0.1
+gua_fast_w: 0.1
+# 语料配比（bin 名包含关键字即匹配），空 = 按大小比例
+bin_weights: "skypile:0.20,zh-4_5-head:0.03,zh-4_5-rest:0.08,edu-en:0.24,wikitext:0.03,cosmopedia-zh:0.27,arxiv-en:0.15"

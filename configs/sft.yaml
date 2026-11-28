@@ -1,0 +1,16 @@
+# SFT 参数预设（v9 实测配置）
+dim: 2048
+layers: 14
+heads: 16
+kv: 4
+seq: 2048
+bs: 1
+accum: 16
+lr: 0.00001
+floor: 0.000001
+warmup: 50
+steps: 14824
+eval_every: 50
+save_every: 100
+gua: true
+mask_role: true

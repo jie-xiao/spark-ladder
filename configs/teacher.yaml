@@ -1,0 +1,6 @@
+# 教师蒸馏参数预设（凭据只走环境变量，不写在这里）
+# export SPARK_TEACHER_API_KEY=...
+# export SPARK_TEACHER_MODEL=qwen3.8-27b
+mode: socratic
+n: 72
+turns: 2

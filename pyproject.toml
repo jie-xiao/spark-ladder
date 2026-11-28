@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spark-ladder"
+version = "1.0.0"
+description = "阶梯先验（ladder-prior）中文语言模型：周易卦象层级先验 + 卦动力学 + 两阶段训练 + 教师蒸馏"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+spark-build-vocab = "spark_ladder.build_vocab:main"
+spark-pretrain = "spark_ladder.pretrain:main"
+spark-sft = "spark_ladder.sft:main"
+spark-eval = "spark_ladder.evaluate:main"
+spark-chat = "spark_ladder.chat:main"
+spark-teacher = "spark_ladder.teacher:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

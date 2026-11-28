@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+*.pt
+*.bin
+*.f32
+!examples/vocab_demo.csv
+data/
+ckpt/
+tokcache/
+sft_ckpt/
+logs/
