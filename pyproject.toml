@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "阶梯先验（ladder-prior）中文语言模型：周易卦象层级先验 + 卦动力学 + 两阶段训练 + 教师蒸馏"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "PolyForm-Noncommercial-1.0.0" }
+license = { text = "AGPL-3.0-or-later WITH Commons-Clause" }
 classifiers = [
     "License :: Free for non-commercial use",
     "Programming Language :: Python :: 3",

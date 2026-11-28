@@ -203,11 +203,19 @@ python -m spark_ladder.teacher --mode knowledge --facts examples/facts_demo.txt 
 
 ## 许可
 
-**PolyForm Noncommercial License 1.0.0**（非商业许可，非 OSI 开源许可）。
+**AGPL-3.0 + Commons Clause**（权限最小的源码可见许可）。
 
-- ✅ 允许：个人学习、教学、学术研究、非营利实验；可为这些目的阅读、运行、修改、分发
-- ❌ 禁止：**任何商业用途与商业性修改**（商业产品/服务内嵌、模型训练与蒸馏、
-  企业内部生产使用、付费课程或咨询交付物等）
-- 商业授权需另行取得著作权人书面许可
+| 允许 | 禁止 |
+|---|---|
+| 学习、教学、科研、非营利使用 | **出售**：付费产品/付费托管/付费咨询支持/付费课程交付物 |
+| 修改、再分发（须沿用同一许可） | **闭源**：分发修改版必须开源；网络服务也须开源（AGPL §13） |
+| 论文/博客/课堂引用 | 移除许可与署名 |
 
-全文见 [`LICENSE`](LICENSE)，中文说明见 [`NOTICE.md`](NOTICE.md)。欢迎 issue / PR（非商业）。
+- 许可证全文：[`LICENSE`](LICENSE)（AGPL-3.0）
+- 附加上限：[`ADDITIONAL_TERMS.md`](ADDITIONAL_TERMS.md)（Commons Clause：禁止出售）
+- 中文说明：[`NOTICE.md`](NOTICE.md)
+
+> 说明：AGPL-3.0 本身是 OSI 开源许可但**允许商用**；叠加 Commons Clause 后
+> 禁止商用，因此属于"源码可见"而非 OSI 开源。这是"权限最小"的取舍——
+> 要纯 OSI 开源就删掉 `ADDITIONAL_TERMS.md`。
+> 商业授权需另行取得著作权人书面许可。
