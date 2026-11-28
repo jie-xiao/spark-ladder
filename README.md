@@ -203,4 +203,11 @@ python -m spark_ladder.teacher --mode knowledge --facts examples/facts_demo.txt 
 
 ## 许可
 
-MIT。欢迎 issue / PR。
+**PolyForm Noncommercial License 1.0.0**（非商业许可，非 OSI 开源许可）。
+
+- ✅ 允许：个人学习、教学、学术研究、非营利实验；可为这些目的阅读、运行、修改、分发
+- ❌ 禁止：**任何商业用途与商业性修改**（商业产品/服务内嵌、模型训练与蒸馏、
+  企业内部生产使用、付费课程或咨询交付物等）
+- 商业授权需另行取得著作权人书面许可
+
+全文见 [`LICENSE`](LICENSE)，中文说明见 [`NOTICE.md`](NOTICE.md)。欢迎 issue / PR（非商业）。
